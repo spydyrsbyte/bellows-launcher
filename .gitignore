@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/launcher.mjs
+!/package.json
+!/apps/
+!/lib/
+!/modules/
+node_modules/
+*.db
+*.log

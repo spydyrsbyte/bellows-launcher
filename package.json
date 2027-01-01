@@ -1,0 +1,10 @@
+{
+  "name": "bellows-launcher",
+  "version": "0.1.0",
+  "description": "Bellows Launcher, a launcher and server extension for Foundry Virtual Tabletop",
+  "author": "Lemnos Forge",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.22.3" },
+  "scripts": { "start": "node launcher.mjs" }
+}

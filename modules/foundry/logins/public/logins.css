@@ -1,0 +1,41 @@
+.launcher-panel .launcher-check { flex-direction: row; align-items: center; }
+.launcher-panel .launcher-check input { width: auto; }
+.launcher-panel .launcher-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; margin: 0; padding: 0; }
+.launcher-panel .launcher-links li { display: flex; align-items: center; margin: 0; }
+.launcher-panel .launcher-links span { margin-right: .4rem; }
+#launcher-login .launcher-problem { margin: 0; color: #ff8a75; }
+#launcher-login .launcher-problem:empty { display: none; }
+body:not(.launcher-user-login) #launcher-login { display: none; }
+body.launcher-user-login :is(#join-game-form, #setup-authentication) { display: none; }
+#launcher-login .launcher-content { display: contents; }
+.join-theme-minimal #join-game #launcher-login h2 { display: none; }
+.launcher-login-tabs { display: flex; flex: none; width: 100%; border-bottom: 1px solid rgb(128 128 128 / 40%); }
+.launcher-login-tabs button { flex: 1; width: auto; height: auto; min-height: 32px; margin: 0 0 -1px; padding: .25rem; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; box-shadow: none; color: inherit; font-weight: bold; opacity: .65; cursor: pointer; }
+.launcher-login-tabs button[aria-pressed="true"] { opacity: 1; border-bottom-color: #ee9b3a; }
+.launcher-login-tabs button:is(:hover, :focus-visible) { opacity: 1; background: rgb(255 255 255 / 8%); }
+#launcher-login .launcher-discord { flex: none; width: 100%; background: #5865f2; border-color: #5865f2; color: #fff; }
+#launcher-login .launcher-discord:is(:hover, :focus-visible) { background: #4752c4; }
+#launcher-login .launcher-discord i { color: inherit; }
+#launcher-login .launcher-discord + .form-group { margin-top: .5rem; }
+.launcher-panel .launcher-details .launcher-actions { flex-wrap: wrap; }
+.launcher-panel .launcher-icon { flex: none; width: 26px; height: 26px; min-height: 0; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; color: #ff6b5e; font-size: 1.05em; line-height: 1; cursor: pointer; }
+.launcher-panel .launcher-icon i { margin: 0; color: inherit; }
+.launcher-panel .launcher-icon:is(:hover, :focus-visible) { background: rgb(255 107 94 / 20%); }
+.launcher-panel .launcher-bar { display: flex; gap: .5rem; margin-bottom: .5rem; }
+.launcher-panel .launcher-bar input { flex: 1; height: 28px; min-height: 0; margin: 0; }
+.launcher-panel .launcher-bar button { flex: none; width: auto; height: 28px; min-height: 0; margin: 0; padding: 0 .75rem; }
+.launcher-panel .launcher-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); grid-auto-flow: dense; gap: 2px 6px; }
+.launcher-panel .launcher-people [hidden] { display: none; }
+.launcher-panel .launcher-tile { display: flex; align-items: center; min-width: 0; height: 30px; border-radius: 4px; }
+.launcher-panel .launcher-tile:is(:hover, .launcher-open) { background: rgb(128 128 128 / 22%); }
+.launcher-panel .launcher-person { display: flex; flex: 1; justify-content: flex-start; align-items: center; gap: .5rem; width: auto; min-width: 0; height: 30px; min-height: 0; margin: 0; padding: 0 .25rem; border: 0; background: none; box-shadow: none; color: inherit; font-weight: bold; text-align: left; cursor: pointer; }
+.launcher-panel .launcher-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.launcher-panel .launcher-picture { flex: none; width: 24px; height: 24px; border: 0; border-radius: 50%; background: #5865f2; color: #fff; font-size: 12px; line-height: 24px; text-align: center; object-fit: cover; }
+.launcher-panel .launcher-banned .launcher-label { color: #ff6b5e; text-decoration: line-through; }
+.launcher-panel .launcher-banned .launcher-picture { filter: grayscale(1); opacity: .6; }
+.launcher-panel .launcher-tile .launcher-icon { opacity: .55; }
+.launcher-panel .launcher-tile .launcher-icon:is(:hover, :focus-visible, [data-sure]) { opacity: 1; }
+.launcher-panel .launcher-icon[data-sure] { width: auto; padding: 0 .4rem; background: #a3271c; color: #fff; font-size: .85em; }
+.launcher-panel .launcher-details { grid-column: 1 / -1; display: flex; flex-direction: column; gap: .35rem; margin-bottom: 4px; padding: .5rem .75rem; border-radius: 4px; background: rgb(128 128 128 / 14%); }
+.launcher-panel .launcher-details p { margin: 0; }
+.launcher-panel .launcher-details .launcher-actions button { height: 26px; min-height: 0; margin: 0; padding: 0 .75rem; }

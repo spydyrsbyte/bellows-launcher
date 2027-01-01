@@ -1,0 +1,18 @@
+.launcher-phone { --phone-bar: 64px; }
+.launcher-phone body { overflow: hidden; touch-action: manipulation; }
+.launcher-phone body * { touch-action: manipulation; }
+.launcher-phone [data-launcher-phone=sheet] nav.tabs { flex-wrap: wrap; height: auto !important; max-height: none; flex: none; row-gap: 4px; }
+.launcher-phone [data-launcher-phone=sheet] nav.tabs > .item { flex: 1 0 auto; height: 40px; line-height: 40px; padding: 0 10px; }
+.launcher-phone .application:not([data-launcher-phone=sheet]) { max-width: 100vw; max-height: calc(100vh - var(--phone-bar)); }
+.launcher-phone :is(#interface, #ui-left, #ui-middle, #ui-right, #ui-top, #ui-bottom, #hud, #board, #navigation, #controls, #players, #hotbar, #sidebar, #logo, #pause, #chat-notifications, #camera-views) { display: none !important; }
+.launcher-phone [data-launcher-phone=sheet] { position: fixed !important; inset: var(--phone-bar) 0 0 0 !important; width: 100% !important; height: auto !important; max-width: none !important; max-height: none !important; min-width: 0 !important; margin: 0 !important; transform: none !important; z-index: 1 !important; border-radius: 0 !important; }
+.launcher-phone [data-launcher-phone=sheet] > .window-header, .launcher-phone [data-launcher-phone=sheet] .window-resizable-handle, .launcher-phone [data-launcher-phone=sheet] .window-resize-handle { display: none !important; }
+#launcher-phone-bar { position: fixed; inset: 0 0 auto 0; z-index: 9000; height: var(--phone-bar); display: flex; gap: 8px; align-items: center; padding: 8px; box-sizing: border-box; background: #1b1b1f; }
+#launcher-phone-bar select { flex: 1; min-width: 0; }
+#launcher-phone-bar :is(select, button), #launcher-phone-roll > button, .launcher-phone-switch { width: auto; height: 48px; padding: 0 14px; font-size: 20px; color: #f4f1ea; background: #34343c; border: 1px solid #5a5a66; border-radius: 6px; }
+#launcher-phone-bar button:disabled { opacity: 0.45; }
+body > .launcher-phone-switch { position: fixed; left: 8px; bottom: 8px; z-index: 9000; }
+#launcher-phone-roll { position: fixed; inset: auto 0 0 0; z-index: 9001; max-height: 70%; display: flex; flex-direction: column; gap: 8px; padding: 12px; box-sizing: border-box; background: #1b1b1f; box-shadow: 0 -4px 18px #000a; }
+#launcher-phone-roll[hidden] { display: none; }
+.launcher-phone-message { overflow: auto; list-style: none; font-size: 20px; }
+#launcher-phone-empty { position: fixed; inset: 40% 24px auto; text-align: center; font-size: 24px; color: #f4f1ea; }
